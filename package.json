@@ -1,0 +1,14 @@
+{
+  "name": "cryptoatelier-openpgp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "test:gpg": "node gpg-interoperability.js"
+  },
+  "dependencies": {
+    "openpgp": "6.3.3"
+  }
+}
